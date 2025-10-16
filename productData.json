@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Noise ColorFit Pro 4",
+    "price": "₹3,799",
+    "image": "https://m.media-amazon.com/images/I/61IYppaanVL._AC_UY327_FMwebp_QL65_.jpg",
+    "alt": "Smartwatch"
+  },
+  {
+    "name": "Trimmer",
+    "price": "₹1,295",
+    "image": "https://m.media-amazon.com/images/I/71ruWw5k5wL._SL1390_.jpg",
+    "alt": "Hair Trimmer"
+  },
+  {
+    "name": "ViewSonic Monitor",
+    "price": "₹12,999",
+    "image": "https://m.media-amazon.com/images/I/61s5Zy1AUNL._SL1500_.jpg",
+    "alt": "Computer Monitor"
+  },
+  {
+    "name": "Epson Projector",
+    "price": "₹34,999",
+    "image": "https://images.unsplash.com/photo-1561154464-82e9adf32764?w=200&h=200&fit=crop",
+    "alt": "Projector"
+  },
+  {
+    "name": "SanDisk SSD 1TB",
+    "price": "₹5,999",
+    "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=200&h=200&fit=crop",
+    "alt": "SSD Drive"
+  },
+  {
+    "name": "ASUS TUF Monitor",
+    "price": "₹18,999",
+    "image": "https://images.unsplash.com/photo-1552831388-6a0b3575b32a?w=200&h=200&fit=crop",
+    "alt": "Gaming Monitor"
+  },
+  {
+    "name": "Dell 27 Monitor",
+    "price": "₹19,999",
+    "image": "https://m.media-amazon.com/images/I/71HhysWhCWL._AC_CR0%2C0%2C0%2C0_SX615_SY462_.jpg",
+    "alt": "Computer Monitor"
+  },
+  {
+    "name": "Acer EK220Q",
+    "price": "₹5,299",
+    "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/monitor/z/l/6/-original-imagze3c9aggznc9.jpeg?q=70",
+    "alt": "Computer Monitor"
+  }
+]
